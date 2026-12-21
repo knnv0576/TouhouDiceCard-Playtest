@@ -1,18 +1,20 @@
 # 東方骰牌戰
 
-**Windows x64 · 繁體中文 · M5.25 免費試玩**
+**Windows x64 · 繁體中文 · M5.25.1 免費試玩**
 
 本作是《東方 Project》的非官方二次創作。選兩名角色搭檔，在五張地圖上利用雙面手牌控制距離、湊齊符卡條件，再以擲骰決勝。
 
 ## 下載與遊玩
 
-[下載 M5.25 Windows 試玩版](https://github.com/knnv0576/TouhouDiceCard-Playtest/releases/download/M5.25/TouhouDiceCard-M5.25-Windows-x64.zip) · [版本說明與校驗碼](https://github.com/knnv0576/TouhouDiceCard-Playtest/releases/tag/M5.25)
+[下載 M5.25.1 Windows 試玩版](https://github.com/knnv0576/TouhouDiceCard-Playtest/releases/download/M5.25.1/TouhouDiceCard-M5.25.1-Windows-x64.zip) · [版本說明與校驗碼](https://github.com/knnv0576/TouhouDiceCard-Playtest/releases/tag/M5.25.1)
 
-在本頁的 **Releases** 選擇 M5.25，下載 `TouhouDiceCard-M5.25-Windows-x64.zip`。完整解壓縮後執行 `TouhouDiceCard.exe`。GitHub 自動提供的 Source code 壓縮檔只包含本頁文件。
+在本頁的 **Releases** 選擇 M5.25.1，下載 `TouhouDiceCard-M5.25.1-Windows-x64.zip`。完整解壓縮後執行 `TouhouDiceCard.exe`。GitHub 自動提供的 Source code 壓縮檔只包含本頁文件。
 
 第一次玩建議選「開始教學」。對戰中按右上角「？」可查閱移動、攻擊與防禦圖解。右鍵或指向手牌按 F 可以翻面。
 
 ## 本版內容
+
+- 新手教學新增金色問號引導，點開圖解一次後即可繼續。
 
 - 12 名角色、五張場景、四種電腦難度，可指定電腦先發與替補。
 - 使用角色獲勝一場就可解鎖專屬牌，先發與替補都算。
